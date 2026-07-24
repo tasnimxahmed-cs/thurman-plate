@@ -1,0 +1,65 @@
+# Local planning notes (keep on your machine; not part of the public repo)
+docs/
+
+# Projucer / CMake build trees
+Builds/
+build/
+cmake-build-*/
+cmake-build-debug/
+cmake-build-release/
+**/x64/
+**/Win32/
+**/Debug/
+**/Release/
+.vs/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Compiled binaries / intermediates
+*.dll
+*.exe
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.obj
+*.o
+*.a
+*.dylib
+*.so
+*.recipe
+*.tlog
+*.log
+*.idb
+*.ipch
+*.aps
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.suo
+
+# Packaged plugin zips — ship via GitHub Releases, not git
+release/
+site/downloads/
+
+# JUCE checkouts / FetchContent (CI pulls its own into build/)
+JUCE/
+_deps/
+
+# Accidental large audio drops (mp3 demos under site/audio/ are intentional)
+site/audio/*.wav
+site/audio/*.aiff
+site/audio/*.aif
+site/audio/*.flac
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+*~
+*.swp

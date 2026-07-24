@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thurman Plate - Texas BBQ Character Plate Reverb</title>
+  <meta name="description" content="Thurman Plate by Tas - a character plate reverb that cooks the tail. Smoke, sizzle, sauce. Free VST3 for Windows." />
+  <meta name="theme-color" content="#12100E" />
+
+  <meta property="og:title" content="Thurman Plate" />
+  <meta property="og:description" content="Texas BBQ character plate reverb. Smoke. Sizzle. Sauce." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/ui-full.png" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Oswald:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="topbar-brand">Thurman Plate</span>
+    <a class="topbar-cta" data-download href="#">Download VST3</a>
+  </header>
+
+  <main>
+    <!-- HERO: one composition - brand, one line, one CTA, atmosphere -->
+    <section class="hero" id="top">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="smoke s1"></div>
+        <div class="smoke s2"></div>
+        <div class="smoke s3"></div>
+        <div class="ember-glow"></div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="hero-dev">by Tas</p>
+        <h1 class="lockup">Thurman Plate</h1>
+        <p class="tagline">Texas BBQ Character Plate</p>
+        <p class="hero-pitch">A plate reverb that cooks the tail - smoke for char, sizzle for crackle, sauce for glaze.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-download href="#">Download free VST3</a>
+          <a class="btn btn-ghost" href="#cook">How it cooks</a>
+        </div>
+        <p class="hero-meta">Windows VST3 · macOS AU + VST3 · Free</p>
+      </div>
+    </section>
+
+    <section class="section cook" id="cook">
+      <header class="section-head">
+        <h2>The cook</h2>
+        <p>Three knobs. One identity. Not a transparent hall - a flavored send.</p>
+      </header>
+
+      <div class="cook-grid">
+        <article class="cook-item">
+          <h3>Smoke</h3>
+          <p>Drive and low-mid char into a soft clip, while the chamber darkens. Bark on the meat.</p>
+        </article>
+        <article class="cook-item">
+          <h3>Sizzle</h3>
+          <p>High-shelf crackle and width - fat rendering on the plate's top end.</p>
+        </article>
+        <article class="cook-item">
+          <h3>Sauce</h3>
+          <p>Light chorus glaze weighted toward the tail, so attacks stay clean and decays shimmer.</p>
+        </article>
+      </div>
+
+      <figure class="plugin-shot">
+        <img src="assets/ui-full.png" width="778" height="419" alt="Thurman Plate plugin UI" />
+      </figure>
+    </section>
+
+    <section class="section presets" id="presets">
+      <header class="section-head">
+        <h2>Named cooks</h2>
+        <p>Factory presets that show what the plugin is for.</p>
+      </header>
+      <ul class="preset-list">
+        <li>Brisket Vocal</li>
+        <li>Pit Snare</li>
+        <li>Midnight Pad</li>
+        <li>Hot Link Guitar</li>
+        <li>Smokehouse Ballad</li>
+        <li>Charcoal Slap</li>
+        <li>Glazed Plate</li>
+        <li>Low &amp; Slow</li>
+        <li>Send - Full Wet</li>
+      </ul>
+    </section>
+
+    <section class="section hear" id="hear">
+      <header class="section-head">
+        <h2>Hear it</h2>
+        <p>Short clips of the factory cooks on real sources.</p>
+      </header>
+      <div class="audio-grid" id="audio-grid">
+        <div class="audio-slot" data-src="audio/brisket-vocal.mp3" data-title="Brisket Vocal">
+          <span class="audio-title">Brisket Vocal</span>
+          <span class="audio-status">Clip coming soon</span>
+        </div>
+        <div class="audio-slot" data-src="audio/pit-snare.mp3" data-title="Pit Snare">
+          <span class="audio-title">Pit Snare</span>
+          <span class="audio-status">Clip coming soon</span>
+        </div>
+        <div class="audio-slot" data-src="audio/glazed-plate.mp3" data-title="Glazed Plate">
+          <span class="audio-title">Glazed Plate</span>
+          <span class="audio-status">Clip coming soon</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download" id="download">
+      <header class="section-head">
+        <h2>Take it to the pit</h2>
+        <p>Free download for Windows and macOS. Unzip, copy into your plugin folder, rescan your DAW.</p>
+      </header>
+
+      <div class="download-panel">
+        <div class="download-actions">
+          <a class="btn btn-primary btn-lg" data-download-win href="#">Download for Windows</a>
+          <a class="btn btn-ghost btn-lg" data-download-mac href="#">Download for Mac</a>
+        </div>
+        <p class="download-file" id="download-filename-win">ThurmanPlate-1.0.0-Win-VST3.zip</p>
+        <p class="download-file" id="download-filename-mac">ThurmanPlate-1.0.0-macOS.zip (AU + VST3)</p>
+
+        <dl class="reqs">
+          <div><dt>Windows</dt><dd>VST3 - Win 10/11 x64</dd></div>
+          <div><dt>macOS</dt><dd>AU + VST3 - Apple Silicon &amp; Intel</dd></div>
+          <div><dt>DAWs</dt><dd>Reaper, Logic, Live, FL, GarageBand...</dd></div>
+          <div><dt>Install</dt><dd>See INSTALL.txt inside each zip</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Thurman Plate</strong> - developed by <strong>Tas</strong></p>
+    <p class="footer-note">Character plate reverb - v1.0.0 - Inspired by Salt Lick BBQ (PitchCraft July 2026)</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

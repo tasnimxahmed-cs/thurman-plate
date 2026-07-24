@@ -1,0 +1,51 @@
+# Build Thurman Plate for macOS (AU + VST3) on GitHub-hosted runners.
+# Does not affect local Windows / Projucer builds.
+#
+# Trigger: push to main touching plugin sources, or manual workflow_dispatch.
+# Artifacts: ThurmanPlate-<version>-macOS.zip (VST3 + AU + INSTALL)
+
+name: Build macOS
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - "Source/**"
+      - "CMakeLists.txt"
+      - ".github/workflows/build-macos.yml"
+      - "scripts/package-macos.sh"
+      - "scripts/INSTALL-mac.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  build-macos:
+    name: macOS AU + VST3
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Ninja
+        run: brew install ninja
+
+      - name: Configure (Release, universal-friendly)
+        run: |
+          cmake -B build -G Ninja \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64"
+
+      - name: Build
+        run: cmake --build build --config Release --parallel
+
+      - name: Package
+        run: bash scripts/package-macos.sh
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ThurmanPlate-macOS
+          path: release/ThurmanPlate-*-macOS.zip
+          if-no-files-found: error
