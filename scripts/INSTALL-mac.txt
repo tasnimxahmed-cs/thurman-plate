@@ -1,49 +1,33 @@
-THURMAN PLATE - macOS Install
-Developer: Tas
-Version: 1.0.0
-Formats: AU + VST3 (universal arm64 + x86_64 when built via CI)
+Thurman Plate
+by Tas
+Version 1.0.0 — macOS AU + VST3
 
-============================================================
-QUICK INSTALL
-============================================================
-
-1. Unzip this archive.
-
+Quick install
+-------------
+1. Unzip this.
 2. Copy the plugins:
 
-   Thurman Plate.vst3      ->  /Library/Audio/Plug-Ins/VST3/
-        (or ~/Library/Audio/Plug-Ins/VST3/ without admin)
+   Thurman Plate.vst3
+     -> ~/Library/Audio/Plug-Ins/VST3/
 
-   Thurman Plate.component ->  /Library/Audio/Plug-Ins/Components/
-        (or ~/Library/Audio/Plug-Ins/Components/)
+   Thurman Plate.component
+     -> ~/Library/Audio/Plug-Ins/Components/
 
-   Example (user folders, no password):
+   (Or drop them in /Library/Audio/Plug-Ins/... if you prefer system-wide.)
 
-     mkdir -p ~/Library/Audio/Plug-Ins/VST3
-     mkdir -p ~/Library/Audio/Plug-Ins/Components
-     cp -R "Thurman Plate.vst3" ~/Library/Audio/Plug-Ins/VST3/
-     cp -R "Thurman Plate.component" ~/Library/Audio/Plug-Ins/Components/
+3. Rescan plugins / restart your DAW.
+4. Look for "Thurman Plate" (manufacturer: Tas).
 
-3. Rescan plugins in your DAW (Logic: restart Logic / use Plug-in Manager).
+Logic and GarageBand need the AU (.component).
+Reaper / Ableton / etc. can use AU or VST3.
 
-4. Insert "Thurman Plate" (manufacturer: Tas).
+If macOS blocks it
+------------------
+System Settings → Privacy & Security → Allow,
+or right-click the plugin → Open once.
 
-============================================================
-GATEKEEPER (first open)
-============================================================
-
-If macOS blocks the plugin:
-
-  - System Settings -> Privacy & Security -> Allow anyway
-  - Or: right-click the .vst3 / .component -> Open (once)
-
-Friend builds are ad-hoc signed. A notarized Developer ID build can come later.
-
-============================================================
-SUPPORTED
-============================================================
-
-- macOS 11+ (Apple Silicon and Intel via universal CI build)
-- AU (Logic, GarageBand, etc.) and VST3 (Reaper, Ableton, etc.)
-
-Windows users: use the separate Win-VST3 zip.
+Tips
+----
+Send/bus: Mix at 100% (preset "Send - Full Wet").
+Insert: start with Brisket Vocal or Pit Snare and blend Mix.
+Smoke / Sizzle / Sauce are the whole point — turn them up.

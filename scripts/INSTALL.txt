@@ -1,55 +1,24 @@
-THURMAN PLATE — Windows VST3 Install
-Developer: Tas
-Version: 1.0.0
-Format: VST3 (64-bit)
+Thurman Plate
+by Tas
+Version 1.0.0 — Windows VST3 (64-bit)
 
-============================================================
-QUICK INSTALL
-============================================================
-
-1. Unzip this archive.
-
-2. Copy the folder named:
-
-     thurman_plate.vst3
-
-   into your VST3 folder:
-
+Quick install
+-------------
+1. Unzip this.
+2. Copy thurman_plate.vst3 into:
      C:\Program Files\Common Files\VST3\
+   (needs admin)
 
-   (You may need administrator permission.)
-
-   Alternate user folder (no admin):
-
+   No admin? Use:
      %LOCALAPPDATA%\Programs\Common\VST3\
 
-3. Open your DAW and rescan plugins
-   (Reaper: Preferences → Plug-ins → VST → Clear cache / re-scan).
+3. Rescan plugins in your DAW.
+4. Look for "Thurman Plate" (manufacturer: Tas).
 
-4. Insert "Thurman Plate" on a track or send.
+That's it.
 
-============================================================
-SUPPORTED
-============================================================
-
-- OS: Windows 10 / 11 (64-bit)
-- Format: VST3
-- DAWs: Reaper, Ableton Live, FL Studio, Cubase, Studio One,
-        Bitwig, Waveform, and other VST3 hosts
-
-macOS (AU / VST3) is not in this build yet.
-
-============================================================
-TIPS
-============================================================
-
-- On a send/bus, start with Mix at 100% (preset: "Send — Full Wet").
-- On an insert, try Brisket Vocal or Pit Snare and blend Mix.
-- Smoke / Sizzle / Sauce are the character cook — that's the point.
-
-============================================================
-CONTACT / UPDATES
-============================================================
-
-Product page: see the download site linked from your purchase/download source.
-Developer: Tas
+Tips
+----
+Send/bus: Mix at 100% (preset "Send - Full Wet").
+Insert: start with Brisket Vocal or Pit Snare and blend Mix.
+Smoke / Sizzle / Sauce are the whole point — turn them up.
